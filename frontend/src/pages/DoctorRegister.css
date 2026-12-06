@@ -1,0 +1,173 @@
+:root {
+  --doc-primary: #0f766e;
+  --doc-primary-hover: #115e59;
+  --doc-bg: #f8fafc;
+  --doc-card: #ffffff;
+  --doc-text-dark: #0f172a;
+  --doc-text-light: #475569;
+  --doc-border: #cbd5e1;
+  --doc-success: #065f46;
+  --doc-success-bg: #d1fae5;
+  --doc-error: #991b1b;
+  --doc-error-bg: #fee2e2;
+}
+
+.doc-register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--doc-bg);
+  padding: 3rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.doc-register-card {
+  background: var(--doc-card);
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 650px;
+}
+
+.doc-register-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.doc-register-header h2 {
+  color: var(--doc-text-dark);
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.doc-register-header p {
+  color: var(--doc-text-light);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.status-banner {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.banner-error {
+  background-color: var(--doc-error-bg);
+  color: var(--doc-error);
+  border: 1px solid rgba(153, 27, 27, 0.2);
+}
+
+.banner-success {
+  background-color: var(--doc-success-bg);
+  color: var(--doc-success);
+  border: 1px solid rgba(6, 95, 70, 0.2);
+}
+
+.doc-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 550px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--doc-text-dark);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--doc-border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--doc-text-dark);
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--doc-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.file-section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 550px) {
+  .file-section-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.file-input {
+  padding: 0.5rem !important;
+  font-size: 0.85rem !important;
+  background-color: #fafafa !important;
+  cursor: pointer;
+}
+
+.btn-submit-doc {
+  background-color: var(--doc-primary);
+  color: #ffffff;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 1rem;
+}
+
+.btn-submit-doc:hover {
+  background-color: var(--doc-primary-hover);
+}
+
+.doc-register-footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--doc-text-light);
+}
+
+.doc-register-footer a {
+  color: var(--doc-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.doc-register-footer a:hover {
+  text-decoration: underline;
+}
